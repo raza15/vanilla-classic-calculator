@@ -7,7 +7,10 @@ font-weight: bold;
   display: flex;
   flex-wrap: wrap;
   max-width: 400px;
+  align-content: center;
+  margin: 0 auto;
 }
+
 input {
   background-color: gray;
   font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
@@ -39,10 +42,12 @@ user-select: none;
   user-select: none;
   box-shadow: 0 10px 20px rgba(0, 0, 0, 0.25);
 }
+
 .clr {
     background-color:darkred;
     color:white;
 }
+
 .del {
     background-color: darkorange;
     color:white;
@@ -52,4 +57,3 @@ user-select: none;
   background-color: orange;
   transform: translateY(3px);
 }
-
