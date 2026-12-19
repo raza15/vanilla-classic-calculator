@@ -1,0 +1,55 @@
+h2 {
+text-align: center;
+font-weight: bold;
+}
+
+.container{
+  display: flex;
+  flex-wrap: wrap;
+  max-width: 400px;
+}
+input {
+  background-color: gray;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  font-variant-numeric: tabular-nums;
+  border: none;
+  flex-basis: 97%;
+  margin: 6px;
+  border-radius: 7px;
+  color: aquamarine;
+  font-family: consolas;
+  font-size: 20px;
+    font-weight: bold;
+  text-align: right;
+  padding: 20px 5px;  
+  height:1.4rem;
+user-select: none;
+    
+}
+
+.btn{
+  flex-basis: 22%;
+  border: 2px solid #ddd;
+  background-color: #fff;
+  padding: 14px;
+  border-radius: 7px;
+  margin: 5px;
+  font-weight: bold;
+  font-size: 1.3rem;
+  user-select: none;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.25);
+}
+.clr {
+    background-color:darkred;
+    color:white;
+}
+.del {
+    background-color: darkorange;
+    color:white;
+}
+
+.btn:active {
+  background-color: orange;
+  transform: translateY(3px);
+}
+
