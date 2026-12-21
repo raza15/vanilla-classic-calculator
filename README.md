@@ -2,7 +2,7 @@
 
 A responsive, zero-dependency classic calculator built with vanilla HTML, CSS, and JavaScript featuring basic arithmetic, square root, sign toggle, and tactile button styling.
 
-🔗 **[Live Demo](https://github.io)**
+🔗 **[Live Demo](https://raza15.github.io/vanilla-classic-calculator/)**
 
 ## ✨ Features
 
