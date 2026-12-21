@@ -1,6 +1,7 @@
 h2 {
     text-align: center;
     font-weight: bold;
+    font-family: "Bahnschrift", "DIN Alternate", "Arial Narrow", "Roboto Condensed", "Segoe UI", -apple-system, sans-serif;
 }
 
 .container {
@@ -9,32 +10,23 @@ h2 {
     max-width: 400px;
     align-content: center;
     margin: 0 auto;
+    justify-content: center;
 }
 
-input {
+#input {
     background-color: gray;
-    font-family:
-        system-ui,
-        -apple-system,
-        BlinkMacSystemFont,
-        "Segoe UI",
-        Roboto,
-        "Helvetica Neue",
-        Arial,
-        sans-serif;
+    font-family: "Segoe UI", -apple-system, "Roboto", "Arial", sans-serif;
     font-variant-numeric: tabular-nums;
-    border: none;
-    flex-basis: 97%;
-    margin: 6px;
+    border: 2px solid #ccc;
+    flex-basis: 92%;
     border-radius: 7px;
     color: aquamarine;
-    font-family: consolas;
-    font-size: 20px;
-    font-weight: bold;
+    font-size: 30px;
     text-align: right;
     padding: 20px 5px;
     height: 1.4rem;
     user-select: none;
+    margin-bottom: 15px;
 }
 
 .btn {
